@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            G-POWER
+        </title>
+        <style>
+            body{
+                margin: 0;
+                padding: 0;
+                font-family: Open Sans, sans-serif;
+                background-image: url(https://www.g-power.com/image?p=%2Fimages%2Fstage_2025.jpg&w=2560&q=75&quot);
+                background-position: bottom;
+                background-repeat: no-repeat;
+                padding-bottom: 250px;
+                background-position-y: -100px;
+                background-size: 2000px;
+                background-color: #060918;
+            }
+            .header{
+                display: flex;
+                align-items: center;
+                border-bottom-width: 2px;
+                border-bottom-style: solid;
+                border-bottom-color: #ee7a18;
+                padding-top: 15px;
+                padding-bottom: 15px;
+                background-color: rgba(0, 0, 0, 0.6);
+                position: fixed;
+                flex-wrap: wrap;
+                transition: 0.8s;
+            }
+            .header:hover{
+                background-color: black;
+                opacity: 0.9;
+            }
+            .logo{
+                height: 67px;
+                width: 67px;
+                padding-left: 109px;
+                cursor: pointer;
+            }
+            .header-text{
+                margin-left: 153px;
+                display: flex;
+                gap: 30px;
+                font-size: 18px;
+                color: white;
+                flex-wrap: wrap;
+                cursor: pointer;
+            }
+            .phone-img{
+                height: 80px;
+                width: 80px;
+                padding-left: 253px;
+                cursor: pointer;
+            }
+            .whatsapp-img{
+                height: 45px;
+                width: 45px;
+                cursor: pointer;
+            }
+            .de{
+                padding-left: 25px;
+                color: white;
+                padding-right: 25px;
+                cursor: pointer;
+                transition: 0.5s;
+            }
+            .de:hover{
+                color: orange;
+            }
+            .maintext{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding-top: 325px;
+                font-family: SuiGenerisRg-Regular, sans-serif;
+            }
+            .úvod{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding-top: 650px;
+            }
+            .g-power{
+                padding-top: 75px;
+                color: #fff;
+                font-size: 16px;
+                display: flex;
+                flex-direction: column;
+                width: 530px;
+                padding-left: 398px;
+            }
+            .img-car{
+                height: 400px;
+                width: 955px;
+                margin-top: 75px;
+                margin-left: 10px;
+                object-fit: cover;
+            }
+            .img-conf{
+                filter: brightness(30%);
+                width: 1897px;
+                height: 300px;
+                object-fit: cover;
+                margin-top: 120px;
+                position: absolute;
+            }
+            .div-conf{
+                margin-top: 200px;
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 35px;
+                color: #ee7a18;
+                transition: transform 0.2s ease;
+                flex-wrap: wrap;
+            }
+            .div-conf:hover{
+                transform: scale(0.9);
+            }
+            .tuning-button{
+                height: 40px;
+                width: 174px;
+                background-color: black;
+                color: white;
+                border: 1px solid #ee7a18;
+                margin-left: 50px;
+                cursor: pointer;
+                transition: 1s;
+            }
+            .tuning-button:hover{
+                background: linear-gradient(to right, #ee7a18, rgb(27, 27, 27));
+            }
+            .div-brand{
+                margin-top: 220px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .img-porsche{
+                width: 955px;
+                height: 400px;
+                object-fit: cover;
+            }
+            .div-brand-text{
+                display: flex;
+            }
+            .brand-text{
+                width: 500px;
+                padding-left: 15px;
+                font-size: 16px;
+                color: white;
+            }
+            .discover-button{
+                margin-left: 15px;
+                width: 185px;
+                height: 40px;
+                background-color: black;
+                border: 1px solid #ee7a18;
+                color: white;
+                font-size: 17px;
+                cursor: pointer;
+            }
+            .discover-button:hover{
+                background: linear-gradient(to right, #ee7a18, rgb(27, 27, 27));
+            }
+            .video-bmw{
+                margin-top: 150px;
+            }
+            .div-location{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                margin-top: 115px;
+            }
+            .div-location-text{
+                color: white;
+                margin-top: 65px;
+                width: 530px;
+                padding-left: 398px;
+                display: flex;
+                flex-direction: column;
+            }
+            .button2{
+                margin-top: 14px;
+                background-color: black;
+                border: 1px solid #ee7a18;
+                color: white;
+                height: 42px;
+                width: 177px;
+                margin-left: 398px;
+                cursor: pointer;
+                transition: 1s;
+            }
+            .button2:hover{
+                background: linear-gradient(to right, #ee7a18, rgb(27, 27, 27));
+            }
+            .img-merc{
+                width: 958px;
+                height: 400px;
+                margin: 52px 0 0 10px;
+                object-fit: cover;
+            }
+            .img-footer{
+                margin-top: 145px;
+                border-top: 2px solid #ee7a18;
+                height: 800px;
+                width: 1897px;
+                position: absolute;
+                filter: brightness(20%);
+                object-fit: cover;
+            }
+            .logo2{
+                height: 100px;
+                width: 100px;
+                cursor: pointer;
+            }
+            .logo2-div{
+                position: relative;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                margin-top: 320px;
+            }
+            .text-div{
+                color: white;
+                font-size: 16px;
+                margin-top: 10px;
+            }
+            .grid-div{
+                display: grid;
+                grid-template-columns: 277px 277px 277px 277px;
+                color: white;
+                margin-top: 80px;
+                text-align: center;
+            }
+            .column{
+                display: flex;
+                flex-direction: column;
+                gap: 35px;
+            }
+            .hover{
+                cursor: pointer;
+                transition: 0.5s;
+            }
+            .hover:hover{
+                color: #ee7a18;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <div>
+                <img class="logo" src="icons-project3/gpower-logo-header.png">
+            </div>
+            <div class="header-text">
+                <div>
+                    CONFIGURATOR
+                    </div>
+                    <div>
+                    FAN SHOP
+                    </div>
+                    <div>
+                    BRAND G-POWER
+                    </div>
+                    <div>
+                    FORGED WHEEL
+                    </div>
+                    <div>
+                    G-POWER HURRICANE CARS
+                    </div>
+                    <div>
+                    LOCATION
+                    </div>
+                    <div>
+                    NEWS
+                    </div>
+            </div>
+            <div style="display: flex;
+            align-items: center;">
+                <img class="phone-img" src="icons-project3/Copilot_20260517_201707.png">
+                <img class="whatsapp-img" src="icons-project3/whatsapp-icon.png">
+                <div class="de">
+                <strong>
+                DE
+                </strong>
+                </div>
+            </div>
+        </div>
+        <div class="maintext">
+            <div style="color: #ee7a18;
+            font-size: 55px;">
+            <strong>
+            MANUFACTURING YOUR DREAMS
+            </strong>
+            </div>
+            <div style="font-size: 40px;
+            color: white;">
+            <strong>
+                PERSONALIZING YOUR IDEAS
+                </strong>
+            </div>
+        </div>
+        <div class="úvod">
+            <div style="font-size: 32px;
+            color: #ee7a18;">
+            <strong>
+            G-POWER®
+            </strong>
+            </div>
+            <div style="font-size: 24px;
+            color: white;">
+            <strong>
+                first class performance
+                </strong>
+            </div>
+        </div>
+
+        <div style="display: flex;">
+        <div>
+        <div class="g-power">
+                Innovation. Dependability. Pure passion. Combining these attributes to create technically superior cars with a style-defining design, the G-POWER brand has been a leading light on the tuning scene for more than 35 years. Our attention to detail, high quality and safety standards, and extensive investments in product development continue to ensure our success.
+            </div>
+            <div class="g-power" style="padding-top: 20px;">
+                Welcome to G-POWER.
+            </div>
+            </div>
+            <img class="img-car" src="icons-project3/Startseite_Willkommen_bei_GP.jpg">
+            </div>
+
+            <div>
+                <img class="img-conf" src="icons-project3/Startseite_Konfigurator.jpg">
+                </div>
+                <div class="div-conf">
+                    <div>
+                        <p style="margin-top: 48px;">
+                        Performance. Uncompromised.
+                        </p>
+                    </div>
+                    <div>
+                        <button class="tuning-button">
+                            <strong>
+                                TUNING PARTS
+                                </strong>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="div-brand">
+                    <div>
+                    <p style="font-size: 32px;
+                    color: #ee7a18;
+                    margin-bottom: 5px;">
+                    <strong>
+                        THE BRAND
+                        </strong>
+                    </p>
+                    </div>
+                    <div>
+                        <p style="font-size: 24px;
+                        color: white;
+                        margin-top: 0px;">
+                        <strong>
+                            Behind the scenes
+                            </strong>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="div-brand-text">
+                    <img class="img-porsche" src="icons-project3/DSC_8243.jpg">
+                    <div>
+                        <div>
+                        <p class="brand-text">
+                            Inspired by a vision of automotive perfection, G-POWER creates high-performance products for customers all around the world. We offer quality individualization of the highest order. Take a look behind the scenes and explore some of our fascinating topic areas.
+                        </p>
+                    </div>
+                    <div>
+                        <button class="discover-button">
+                                DISCOVER NOW
+                        </button>
+                    </div>
+                    </div>
+                </div>
+                    <iframe class="video-bmw" width="1897" height="1000"  src="https://www.youtube.com/embed/uK3-1GdfkIU?si=nSq-1npxg9ImDhJQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                    <div class="div-location">
+                        <div style="color: #ee7a18;
+                        font-size: 32px;">
+                            <strong>
+                                LOCATION
+                                </strong>
+                        </div>
+                        <div style="color: white;
+                        font-size: 24px;">
+                            <strong>
+                                Around the World
+                                </strong>
+                        </div>
+                    </div>
+
+                    <div style="display: flex;">
+                        <div>
+                        <div class="div-location-text">
+                            As well as our headquarters in Germany, the Locations section lists the details of a qualified G-POWER retailer near you.
+                        </div>
+                        <div>
+                            <button class="button2">
+                                DISCOVER NOW
+                            </button>
+                        </div>
+                        </div>
+                            <img class="img-merc" src="icons-project3/DSC_4868.jpg">
+                    </div>
+
+                    <div>
+                    <img class="img-footer" src="icons-project3/Footer.jpg">
+                    </div>
+                    <div class="logo2-div">
+                        <div>
+                            <img class="logo2" src="icons-project3/gpower-logo-header.png">
+                        </div>
+                        <div class="text-div">
+                            <strong>
+                            first class performance
+                            </strong>
+                        </div>
+
+                        <div class="grid-div">
+                            <div class="column">
+                                <div class="hover">
+                                    CONFIGURATOR
+                                </div>
+                                <div class="hover">
+                                    G-POWER HURRICANE CARS
+                                </div>
+                                <div class="hover">
+                                    NEWS
+                                </div>
+                                </div>
+
+                            <div class="column">
+                                <div class="hover">
+                                    FANSHOP
+                                </div>
+                                <div class="hover">
+                                    LOCATION
+                                </div>
+                                <div class="hover">
+                                    IMPRINT
+                                </div>
+                                </div>
+
+                            <div class="column">
+                                <div class="hover">
+                                    BRAND G-POWER
+                                </div>
+                                <div class="hover">
+                                    CAREER
+                                </div>
+                                <div class="hover">
+                                    AGB
+                                </div>
+                                </div>
+
+                            <div class="column">
+                                <div class="hover">
+                                    FORGED WHEEL
+                                </div>
+                                <div class="hover">
+                                    CONTACT
+                                </div>
+                                <div class="hover">
+                                    PRIVACY POLICY
+                                </div>
+                                </div>
+                    </div>
+    </body>
+</html>
